@@ -3,11 +3,9 @@
 **We watch the watchers.** Grafana dashboards, Prometheus rules, and
 wall-display feeds.
 
-<p align="center">
-  <a href="https://docs.jacobpevans.com"><img src="https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square" alt="Documentation" /></a>
-  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square" alt="Apache-2.0" /></a>
-  <a href="https://www.conventionalcommits.org"><img src="https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square" alt="Conventional Commits" /></a>
-</p>
+[![Documentation](https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square)](https://docs.jacobpevans.com)
+[![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0)
+[![Conventional Commits](https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square)](https://www.conventionalcommits.org)
 
 ## What lives here
 
@@ -27,16 +25,13 @@ off.)
 
 ### homelab
 
-| Repository | Description |
-| --- | --- |
-| [homelab-wall-feed](https://github.com/jpe-siem-observability/homelab-wall-feed) | Read-only gateway: serves observability data to a homelab dashboard. |
-| [prometheus-homelab-rules](https://github.com/jpe-siem-observability/prometheus-homelab-rules) | Prometheus rules: record metrics and alert on conditions across homelab services. |
+- [homelab-wall-feed](https://github.com/jpe-siem-observability/homelab-wall-feed): Read-only gateway: serves observability data to a homelab dashboard.
+- [prometheus-homelab-rules](https://github.com/jpe-siem-observability/prometheus-homelab-rules): Prometheus rules: record metrics and alert on conditions
+  across homelab services.
 
 ### Other
 
-| Repository | Description |
-| --- | --- |
-| [grafana-dashboards](https://github.com/jpe-siem-observability/grafana-dashboards) | Grafana-native dashboard JSON for the homelab Grafana stack |
+- [grafana-dashboards](https://github.com/jpe-siem-observability/grafana-dashboards): Grafana-native dashboard JSON for the homelab Grafana stack
 
 ## Archived repositories (0)
 
