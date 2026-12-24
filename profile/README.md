@@ -35,7 +35,9 @@ off.)
 
 ## Archived repositories (0)
 
-_No archived repositories._ <!-- org-index:end -->
+_No archived repositories._
+
+<!-- org-index:end -->
 
 ## How to use it
 
