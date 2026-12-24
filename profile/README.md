@@ -21,21 +21,27 @@ description and topics, so it never goes stale. (It also never takes a day
 off.)
 
 <!-- org-index:start -->
+
 ## Repositories
-
-### homelab
-
-- [homelab-wall-feed](https://github.com/jpe-siem-observability/homelab-wall-feed): Read-only gateway: serves observability data to a homelab dashboard.
-- [prometheus-homelab-rules](https://github.com/jpe-siem-observability/prometheus-homelab-rules): Prometheus rules: record metrics and alert on conditions
-  across homelab services.
 
 ### Other
 
-- [grafana-dashboards](https://github.com/jpe-siem-observability/grafana-dashboards): Grafana-native dashboard JSON for the homelab Grafana stack
+- [.agents](https://github.com/jpe-siem-observability/.agents): Organization-wide agent skills (topics: agent-skills, ai-agents)
+- [.github](https://github.com/jpe-siem-observability/.github): Organization profile and community defaults for observability dashboards and alert rules
+  (topics: community-health-files, organization-defaults)
+
+### homelab
+
+- [grafana-dashboards](https://github.com/jpe-siem-observability/grafana-dashboards): Grafana-native dashboard JSON for the homelab Grafana stack (topics:
+  dashboards, grafana, homelab, observability)
+- [homelab-wall-feed](https://github.com/jpe-siem-observability/homelab-wall-feed): Read-only gateway: serves observability data to a homelab dashboard.
+  (topics: api, configuration, homelab, monitoring, nginx, observability, prometheus)
+- [prometheus-homelab-rules](https://github.com/jpe-siem-observability/prometheus-homelab-rules): Prometheus rules: record metrics and alert on conditions
+  across homelab services. (topics: alerting, homelab, metrics, monitoring, observability, prometheus, yaml)
 
 ## Archived repositories (0)
 
-_No archived repositories._
+No archived repositories.
 
 <!-- org-index:end -->
 

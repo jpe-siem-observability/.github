@@ -1,0 +1,11 @@
+# jpe-siem-observability
+
+Repository index for the jpe-siem-observability GitHub organization.
+
+## Repositories
+
+- [grafana-dashboards](https://github.com/jpe-siem-observability/grafana-dashboards): Grafana-native dashboard JSON for the homelab Grafana stack
+- [homelab-wall-feed](https://github.com/jpe-siem-observability/homelab-wall-feed): Read-only gateway: serves observability data to a homelab dashboard.
+- [prometheus-homelab-rules](https://github.com/jpe-siem-observability/prometheus-homelab-rules): Prometheus rules: record metrics and alert on conditions across homelab services.
+- [.agents](https://github.com/jpe-siem-observability/.agents): Organization-wide agent skills
+- [.github](https://github.com/jpe-siem-observability/.github): Organization profile and community defaults for observability dashboards and alert rules
